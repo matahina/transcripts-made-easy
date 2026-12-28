@@ -853,7 +853,7 @@ def launch_transcript(the_model, input_files, the_language_whisper, the_language
                             )
 
                             aligner_inputs, word_lists = aligner_processor.prepare_forced_aligner_inputs(
-                                audio=audio_url, transcript=transcript, language=language)
+                                audio=audio_data, transcript=transcript, language=language)
                             aligner_inputs = aligner_inputs.to(aligner_model.device, aligner_model.dtype)
 
                             if full_prompt != "":
