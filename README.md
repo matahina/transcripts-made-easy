@@ -46,7 +46,7 @@ winget install -e --id Python.Python.3.14
 winget install -e --id BtbN.FFmpeg.LGPL.Shared.8.1
 pip install --upgrade pip
 pip install torch torchcodec --index-url https://download.pytorch.org/whl/cu126
-pip install transformers accelerate librosa content-types nagisa soynlp openai-whisper faster-whisper
+pip install transformers accelerate librosa content-types nagisa soynlp openai-whisper faster-whisper "av<19"
 ```
 
 Now you can clone/download this repo and execute python files.
@@ -60,7 +60,7 @@ apt install --no-install-recommends ffmpeg
 python3 -m venv asr_stuff
 source asr_stuff/bin/activate
 pip install torch torchcodec --index-url https://download.pytorch.org/whl/cu126
-pip install transformers accelerate librosa content-types nagisa soynlp openai-whisper faster-whisper
+pip install transformers accelerate librosa content-types nagisa soynlp openai-whisper faster-whisper "av<19"
 ```
 
 Don't forget to activate your python-venv before using scripts.
